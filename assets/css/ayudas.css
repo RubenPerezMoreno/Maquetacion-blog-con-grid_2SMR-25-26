@@ -1,0 +1,85 @@
+
+/* COLOR DE TEXTOS */
+.txt-black{color:black;}
+.txt-blue{color:blue;}
+.txt-green{color:green;}
+.txt-red{color:red;}
+.txt-white{color:white;}
+.txt-yellow{color:yellow;}
+
+
+/* TAMAÑO DE TEXTOS */
+.txt-05{font-size: 5px;}
+.txt-10{font-size: 10px;}
+.txt-15{font-size: 15px;}
+.txt-20{font-size: 20px;}
+.txt-25{font-size: 25px;}
+.txt-30{font-size: 30px;}
+.txt-35{font-size: 35px;}
+.txt-40{font-size: 40px;}
+.txt-45{font-size: 45px;}
+.txt-50{font-size: 50px;}
+
+
+/* GROSOR DEL TEXTO */
+.txt-bold{font-weight: 700;}
+.txt-thin{font-weight: 100;}
+
+
+/* ALINEACION DEL TEXTO dentro de su caja*/
+.txt-center{text-align: center;}
+.txt-end{text-align: end;}
+.txt-justify{text-align: justify;}
+.txt-start{text-align: start;}
+
+
+/* COLOR DEL FONDO */
+.bg-black{background-color: black;}
+.bg-blue{background-color: blue;}
+.bg-green{background-color: green;}
+.bg-red{background-color: red;}
+.bg-white{background-color: white;}
+.bg-yellow{background-color: yellow;}
+
+
+
+/* PADDING */
+.pd-1x{ padding: 1em;}
+.pd-2x{ padding: 2em;}
+.pd-3x{ padding: 3em;}
+.pd-5x{ padding: 4em;}
+.pd-5x{ padding: 5em;}
+
+
+/* MARGIN */
+.mg-1x{ margin: 1em;}
+.mg-2x{ margin: 2em;}
+.mg-3x{ margin: 3em;}
+.mg-5x{ margin: 4em;}
+.mg-5x{ margin: 5em;}
+
+
+
+
+/* CONTENEDORES */
+.contenedor-1000{
+    width: 1000px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contenedor-1200{
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* IMAGENES */
+.img-100{
+    width: 100%;
+}
+
+
+
+
+

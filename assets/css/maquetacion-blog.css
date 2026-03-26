@@ -1,0 +1,251 @@
+/* GENERALES ---------------------------------------------------------------- */
+@font-face {
+    font-family: Nunito;
+    src: url(../fonts/Nunito-VariableFont_wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Nunito;
+}
+
+
+/* ENCABEZADO --------------------------------------------------------------- */
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0px;
+}
+
+.encabezado img {
+    width: 200px;
+}
+
+.menu a {
+    padding: 15px 50px;
+    text-decoration: none;
+    color: black;
+    font-size: 1em;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    background-color: #FFB733;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+    
+
+/* CONTENIDO PRINCIPAL ------------------------------------------------------ */
+
+/* Lado izquierdo ------------------------------- */
+.hero {
+    width: 100%;
+    border-radius: 10px;
+}
+
+main{
+    padding: 30px;
+}
+
+main h3{
+    font-size: 2em;
+}
+
+.comentario {
+    background-color: black;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+.comentario:hover {
+    color: black;
+    cursor: pointer;
+}
+
+main p{
+    margin: 25px 0px;
+    line-height: 1.5em;
+    font-size: 1.5em;
+}
+
+.txt-crear {
+    font-weight: bolder;
+    text-decoration: underline #FFB733 3px;
+}
+.txt-crear:hover {
+    background-color: #FFB733;
+    border-radius: 5px;
+}
+
+.txt-blogs {
+    background-color: #64B044;
+    color: white;
+}
+
+/* Lado derecho --------------------------------- */
+
+.recuadro {
+    border: 2px black solid;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.bg-mostaza {
+    background-color: #FFB733;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    padding: 10px 0px;
+    font-weight: bolder;
+    font-size: 1.2em;
+}
+
+.btn {
+    background-color: black;
+    color: white;
+    padding: 5px 25px;
+    border-radius: 25px;
+    display: block;
+    margin: 0 50px 20px 50px;
+}
+
+.recuadro p{
+    margin-bottom: 15px;
+}
+
+.iconos{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    bottom: 10px;
+}
+.iconos i{
+    font-size: 1.25em;
+    padding: 5px;
+    border: 2px solid white;
+}
+.iconos i:hover{
+    background-color: #FFB733;
+    border: 2px solid black;
+    border-radius: 10px;
+}
+
+.imagen-redonda{
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    border: white 5px solid;
+
+    background-image: url(../img/puerta_alcala_dia.jpg);
+    background-position: center  center;
+    background-size: cover;
+}
+.imagen-redonda:hover{
+    border-color:#FFB733;
+    background-image: url(../img/puerta_alcala_noche_2.jpg);
+}
+
+.recuadro-central{
+    background-color: #FFB733;
+    padding: 25px;
+}
+
+.empieza{
+    font-size: 2em;
+    line-height: 1em;
+    margin-bottom: 15px;    
+}
+
+.recuadro-central p{
+    line-height: 2em;
+    margin-bottom: 15px;    
+}
+
+.recuadro input {
+    width: 90%;
+    margin-bottom: 10px;
+    border-radius: 10px;
+        border-color: black;
+    border-style: solid;
+
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+#btn-meapunto{
+    width: auto;
+    background-color: black;
+    color: white;
+    font-weight: bold;
+    border-radius: 10px;
+    border-color: black;
+    border-style: solid;
+    padding: 10px 20px;
+    display: block;
+    margin: 0 auto;
+    margin-bottom: 15px;
+}
+
+#chk{
+    width: auto;
+}
+
+.politica{
+    font-weight: bold;
+    color: black;
+    text-decoration: none;
+}
+
+.politica:hover{
+    text-decoration: underline;
+}
+.politica-privacidad {
+    background-color: black;
+}
+
+details p{
+    text-align: left;
+    font-size: 0.8em;
+}
+summary{
+    margin: 10px 0px;
+    padding: 10px 0px;
+}
+summary:hover {
+    background-color: black;
+    color: white;
+}
+
+#lupa{
+    border: none;
+}
+
+
+
+/* PIE DE PAGINA ------------------------------------------------------------ */
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.img-130{ width: 130px;}
+.img-150{ width: 150px;}
+
+footer p{
+    padding: 15px;
+}
+
+.enlaces-pie{
+    padding: 20px;
+}
+
+.enlaces-pie a{
+    color: white;
+    text-decoration: none;
+    padding: 0px 10px;
+}

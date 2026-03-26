@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplo maquetación con Grid</title>
+
+    <link rel="stylesheet" href="assets/css/ayudas.css">
+
+    <!-- FontAwesome v7.1.0 - https://fontawesome.com/ -->
+    <link rel="stylesheet" href="assets/icons/fontawesome/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/icons/fontawesome/css/brands.css">
+    <link rel="stylesheet" href="assets/icons/fontawesome/css/regular.css">
+    <link rel="stylesheet" href="assets/icons/fontawesome/css/solid.css">
+
+    <!-- 960 Grid System - Custom - https://960.gs/  -->
+    <link rel="stylesheet" href="assets/css/grid-1200.css">
+
+    <link rel="stylesheet" href="assets/css/maquetacion-blog.css">
+</head>
+
+<!-- Original a copiar => https://miposicionamientoweb.es/ejemplos-de-blogs/ -->
+
+<body>
+
+    <div class="container_12">
+
+        <!-- Encabezado ------------------------------------------------------->
+        <div class="grid_12 encabezado">
+            <img src="assets/img/logo-mi-Posicionamiento-Web-ojo.svg" alt="">
+            <div class="menu">
+                <a href="">🙋‍♂️ Te ayudo</a>
+                <a href="">⚙️ Recursos Blog</a>
+                <a href="">✉️ Contacto</a>
+            </div>
+        </div>
+        <div class="clear"></div>
+
+        <!-- Zona Contenido --------------------------------------------------->
+
+        <!-- Lado izquierdo -->
+        <div class="grid_8">
+            <img src="assets/img/ejemplos-de-blogs.png.webp" class="hero" alt="">
+            <main>
+                <h3>Ejemplos de blogs para inspirarte</h3>
+                <p class="txt-end">
+                    <span class="comentario">22 comentarios</span>
+                    </ps>
+                <p>
+                    Si estás pensando en <span class="txt-crear">crear un blog</span> pero no tienes muy claro por donde
+                    empezar, siempre viene bien <span class="txt-bold">inspirarse</span> (que no copiarse, que te veo
+                    👀) echándole un ojito a otros blogs que ya lo estén petando o que están haciendo cosas muy chulas.
+                    👌
+                </p>
+                <p>
+                    Pues aquí va una lista de <span class="txt-blogs">12 blogs</span> de diferentes tipos (moda, viajes,
+                    estilo de vida, emprendimiento, marketing, salud, etc.) que te van a venir de perlas para hacerte a
+                    la idea de cómo <span class="txt-bold">podría ser el tuyo.</span>
+                </p>
+                <p>
+                    ¡Ahí lo llevas! 👇
+                </p>
+            </main>
+        </div>
+
+        <!-- Lado derecho -->
+        <div class="grid_4">
+            <!-- Recuadro de arriba -->
+            <div class="recuadro txt-center">
+                <h4 class="bg-mostaza">¿Quién es Colegio Joyfe?</h4>
+                <div class="iconos">
+                    <i class="fa-brands fa-telegram"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                    <div class="imagen-redonda"></div>
+                    <i class="fa-brands fa-linkedin"></i>
+                    <i class="fa-brands fa-youtube"></i>
+                    <i class="fa-brands fa-twitch"></i>
+                </div>
+                <a class="btn">
+                    Seguir a @colegiojoyfe
+                </a>
+                <p>
+                    <span class="txt-bold">Bloguero</span>, o al menos vivo de ello...
+                </p>
+                <p>
+                    Vamos, que me encanta el blog y el <span class="txt-bold">SEO</span>
+                </p>
+            </div>
+
+            <!-- Recuadro central -->
+            <div class="recuadro txt-center recuadro-central">
+                <h2 class="empieza">Empieza a vivir de tu blog 📖</h2>
+                <p>
+                    Apúntate y te guiaré por <span class="txt-bold">5 lecciones en vídeo</span> para ayudarte a empezar
+                </p>
+                <form action="">
+                    <input type="text" name="nombre" id="" placeholder="solo tu nombre">
+                    <input type="email" name="email" id="" placeholder="y tu email">
+                    <input type="submit" id="btn-meapunto" value="!Me apunto!">
+                    <input type="checkbox" name="" id="chk">
+                    <label for="chk">Acepto dejar mis datos para recibir la guía <a href="https://example.com"
+                            class="politica">(política privacidad)</a></label>
+                </form>
+
+                <details>
+                    <summary><span class="txt-center txt-bold">Tus datos + protegidos que el Área 51</span></summary>
+                    <p>
+                        <span class="txt-bold">Responsable » </span>Profe de Web
+                        <br>
+                        <span class="txt-bold">Finalidad » </span>enviarte la guía para vivir de un blog y mi newsletter
+                        (así de sencillo)
+                        <br>
+                        <span class="txt-bold">Legitimación » </span>tu consentimiento (como dice Amaral, sin ti no soy
+                        nada)
+                        <br>
+                        <span class="txt-bold">Destinatarios » </span>tus datos los guardaré en un Bucket de AWS, mi
+                        proveedor de email marketing, que cumple con el nivel de seguridad que pide el RGPD, más
+                        protegidos que el
+                        Área 51
+                        <br>
+                        <span class="txt-bold">Derechos » </span>por supuesto tendrás derecho, entre otros, a acceder,
+                        rectificar, limitar y suprimir tus datos (tú pide por esa boquita)
+                    </p>
+                </details>
+            </div>
+
+            <!-- Recuadro de abajo -->
+            <div class="recuadro">
+                <form action="">
+                    <input type="text" name="" id="lupa" placeholder="🔎 Dime qué buscas...">
+                </form>
+            </div>
+        </div>
+        <div class="clear"></div>
+    </div>
+
+    <footer>
+        <img src="assets/img/dmca-protegido.png.webp" class="img-130" alt="DMCA.com Protection Status">
+        <img src="assets/img/sello-doble-50.png.webp" class="img-150" alt="Sello de Confianza Online">
+        <p>Copyright © en este año que estás viviendo yas rai nau</p>
+        <p>
+            <img src="assets/img/favicon-miPW-48.png" alt="miposicionamientoweb.es">
+            mi Posicionamiento Web
+        </p>
+        <div class="enlaces-pie">
+            <a href="">Aviso legal |</a>
+            <a href="">Política de privacidad |</a>
+            <a href="">Política de cookies |</a>
+            <a href="">Condiciones de contratación</a>
+        </div>
+    </footer>
+
+</body>
+
+</html>
